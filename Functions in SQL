@@ -1,0 +1,46 @@
+Main uses of functions in SQL
+
+1.Data manipulation
+   * Modify or format data values.
+Examples:
+   UPPER(name) – converts text to uppercase
+   LOWER(email) – converts text to lowercase
+   TRIM(address) – removes extra spaces
+
+2.Calculations and math operations
+    * Perform arithmetic or mathematical calculations.
+Examples:
+ROUND(price, 2)
+ABS(balance)
+POWER(x, y)
+
+3.Aggregating data
+  * Summarize data across multiple rows.
+  * Common aggregate functions:
+COUNT() – number of rows
+SUM() – total value
+AVG() – average
+MIN() / MAX() – smallest / largest value
+
+4.Date and time handling
+   * Work with dates and timestamps.
+Examples:
+NOW() or CURRENT_DATE
+DATEDIFF(end_date, start_date)
+YEAR(order_date)
+
+5.Data conversion
+     *Convert values from one data type to another.
+Examples:
+CAST(amount AS DECIMAL)
+CONVERT(date, order_date)
+
+6.Conditional logic
+      *Apply logic within queries.
+
+Examples:
+COALESCE(column, default_value) – handles NULL values
+NULLIF(a, b) – returns NULL if values are equal
+
+7.Reusability and consistency
+       *User-defined functions (UDFs) allow reusable logic across queries, ensuring consistent calculations and rules.
