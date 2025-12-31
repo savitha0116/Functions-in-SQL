@@ -1,0 +1,17 @@
+DELIMITER $$
+
+CREATE FUNCTION get_product_name(p_product_id INT)
+RETURNS VARCHAR(100)
+DETERMINISTIC
+BEGIN
+    DECLARE v_product_name VARCHAR(100);
+
+    SELECT product_name
+    INTO v_product_name
+    FROM products
+    WHERE product_id = p_product_id;
+
+    RETURN v_product_name;
+END$$
+
+DELIMITER ;
